@@ -1,4 +1,4 @@
-// ==================== FUNCTION OVERLOADING - QUESTION 1 ====================
+//  FUNCTION OVERLOADING - QUESTION 1 
 #include <iostream>
 #include <iomanip>
 using namespace std;
@@ -34,7 +34,7 @@ int main() {
     return 0;
 }
 
-// ==================== ARRAYS - QUESTION 1 ====================
+//  ARRAYS - QUESTION 1 
 #include <iostream>
 #include <iomanip>
 using namespace std;
@@ -87,7 +87,7 @@ int main() {
     return 0;
 }
 
-// ==================== ARRAYS - QUESTION 2 ====================
+//  ARRAYS - QUESTION 2 
 #include <iostream>
 #include <iomanip>
 using namespace std;
@@ -132,7 +132,7 @@ int main() {
     return 0;
 }
 
-// ==========ARRAYS - QUESTION 3 =============
+// ARRAYS - QUESTION 3 
 #include <iostream>
 #include <iomanip>
 using namespace std;
